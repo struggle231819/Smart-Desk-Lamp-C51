@@ -1,6 +1,6 @@
 # Smart Desk Lamp Controller (STC89C52RC / Keil C51)
 
-基于 **STC89C52RC（11.0592MHz · 12T 模式）** 与自定义 **100×100mm 双层 PCB 底板** 设计的非阻塞智能台灯控制系统，支持离线语音控制、暗光有人自动照明、防近视超声波声光报警及传感器故障降级。
+基于 **STC89C52RC（11.0592MHz · 12T 模式）** 与 **100×100mm 双层 PCB 底板（AI 辅助布板 · 打样装配验证）** 设计的非阻塞智能台灯控制系统，支持离线语音控制、暗光有人自动照明、防近视超声波声光报警及传感器故障降级。
 
 ![Smart Desk Lamp Hardware Setup](docs/hardware_setup.jpg)
 
@@ -38,7 +38,7 @@ flowchart LR
 | 模块 | 引脚 / 连接 | 说明 |
 | :--- | :--- | :--- |
 | **主控板** | STC89C52RC（11.0592MHz · 12T） | STC12/STC89 系统板 V1.0，Type-C + CH340E |
-| **自定义底板** | 100×100mm 双层 PCB（REV2） | 嘉立创 EDA 设计，集成传感与声光外设接口 |
+| **底板（REV2）** | 100×100mm 双层 PCB | AI 辅助设计并打样装配，集成传感与声光外设接口 |
 | **LED D1（调光负载）** | `P3.5`（默认低电平点亮） | 可改 `LED_ON_LEVEL` / `LED_OFF_LEVEL` 适配极性 |
 | **GY-302 BH1750** | `SCL=P1.0`, `SDA=P1.1`, `ADDR=GND` | I2C 7 位地址 `0x23`（写 `0x46` / 读 `0x47`） |
 | **HC-SR04（宽压版）** | `Trig=P1.2`, `Echo=P1.3` | 5V 供电直连；20µs 触发 + Timer2 脉宽测量 |
