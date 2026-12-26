@@ -1,0 +1,14 @@
+# Keil C51 build outputs
+Objects/
+Listings/
+*.obj
+*.lst
+*.m51
+*.lnp
+*.plg
+*.build_log.htm
+*.hex
+*.bin
+*.uvgui.*
+*.uvopt
+*.bak
